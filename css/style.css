@@ -1,0 +1,31 @@
+
+*{
+  margin: 0;
+}
+
+body{
+  bockground-color: yellow;
+  font-family:
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+main{
+  flex: 1;
+  width: 600px;
+}
+#projects{
+  display: grid;
+  grid-template-column: 1fr 1fr;
+}
+
+h1,h2{
+font-family:
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+}
+figure img{
+  width: 100%;
+  height: auto;
+}
