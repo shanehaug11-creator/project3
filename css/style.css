@@ -15,6 +15,11 @@ body{
 main{
   flex: 1;
   width: 600px;
+  margin: auto;
+}
+
+#welcome{
+  min-height:80vh;
 }
 #projects{
   display: grid;
